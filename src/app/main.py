@@ -1,6 +1,9 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api.v1 import router as api_router
+from dotenv import load_dotenv
+
+load_dotenv()
 
 app = FastAPI(
     title = "RFBF Backend",
