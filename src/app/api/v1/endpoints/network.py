@@ -6,7 +6,7 @@ import os
 router = APIRouter()
 
 @router.get("/getgeojson", response_model=ResponseBase)
-def give_geojson(name:str):
+def give_geojson(name: str):
     data_source_base = os.environ.get("DATA_SOURCE_PATH")
     full_path = os.path.join(data_source_base, name)
     
@@ -19,3 +19,4 @@ def give_geojson(name:str):
         return { "message": geojson_content, "status": HTTP_STATUS.HTTP_200_OK }
     return {"message": "An error occurred while reading the file.", "status": HTTP_STATUS.HTTP_500_INTERNAL_SERVER_ERROR}
     
+

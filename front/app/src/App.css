@@ -1,35 +1,33 @@
-.calculator {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  margin-top: 50px;
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
-.calculator input {
-  padding: 8px 12px;
+.app-container h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.geojson-section {
+  padding: 20px 0;
+}
+
+.geojson-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
   font-size: 16px;
-  border: 1px solid #ccc;
+  border: 2px solid #ddd;
   border-radius: 4px;
-  width: 200px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
 }
 
-.calculator button {
-  padding: 10px 20px;
-  font-size: 16px;
-  background-color: #646cff;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  margin-top: 10px;
-}
-
-.calculator button:hover {
-  background-color: #535bf2;
-}
-
-.calculator p {
-  font-size: 18px;
-  font-weight: bold;
+.geojson-input:focus {
+  outline: none;
+  border-color: #646cff;
 }

@@ -1,0 +1,38 @@
+.geojson-viewer {
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  margin: 20px 0;
+}
+
+.geojson-viewer h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.geojson-viewer.error {
+  background-color: #fee;
+  border-color: #fcc;
+  color: #c33;
+  padding: 20px;
+}
+
+/* Fix Leaflet map container sizing */
+.leaflet-container {
+  background-color: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Customize popup and tooltip styles */
+.leaflet-popup-content {
+  font-size: 14px;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 4px;
+}

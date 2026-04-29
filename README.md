@@ -24,6 +24,16 @@ A clean, scalable, easy spinup framework for quick project initialization with F
 └── requirements.txt
 ```
 
+## Features
+
+### GeoJSON Viewer
+Interactive map component for visualizing GeoJSON data. Fetches data from the backend API endpoint:
+```
+GET /api/v1/network/getgeojson?name={fileName}
+```
+
+The viewer supports all GeoJSON geometry types and automatically fits the map bounds to display all features.
+
 ## Quick Start (Full Stack)
 
 ```bash
